@@ -1,0 +1,9 @@
+{
+  "title": "Zhipu AI Releases GLM-5 with 744B Parameters",
+  "source": "Zhipu AI",
+  "url": "https://www.zhipuai.cn/",
+  "date": "2026-02-11",
+  "summary": "Chinese AI company Zhipu released GLM-5 featuring 744B total parameters with 40B active parameters. The model achieved 77.4 on SWE-bench Verified test and demonstrated capability to autonomously build C language compilers. A developer reportedly created a complete game using the model in just 12 hours.",
+  "topics": ["LLM", "Chinese AI", "Open Source", "Code Generation"],
+  "importance": "medium"
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Google Releases IsoDDE Drug Discovery Engine Outperforming AlphaFold 3",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/technology/ai/isodde-drug-discovery",
+  "date": "2026-03-02",
+  "summary": "Google released IsoDDE, a closed-source drug design engine that significantly outperforms AlphaFold 3 in molecular structure prediction and drug candidate generation. The engine represents a major breakthrough in computational drug discovery, potentially reducing drug development timelines from years to months.",
+  "topics": ["research", "google", "healthcare", "drug-discovery"],
+  "importance": "high"
+}

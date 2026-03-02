@@ -1,0 +1,9 @@
+{
+  "title": "Google Gemini 3.1 Pro Launches with Doubled Reasoning Performance",
+  "source": "Google AI / Multiple Reports",
+  "url": "https://blog.google/technology/ai/",
+  "date": "2026-02-19",
+  "summary": "Google released Gemini 3.1 Pro with dramatically improved reasoning capabilities, achieving 77.1% on the ARC-AGI-2 test (2x improvement over previous generation) and 44.4% on Humanity's Last Exam. The model demonstrates enhanced complex engineering capabilities including ability to generate complete Windows 11 WebOS and 3D sandbox interactive projects.",
+  "topics": ["LLM", "Google", "Reasoning Models", "Benchmark Performance"],
+  "importance": "high"
+}
